@@ -1,5 +1,5 @@
 # 🛒 Smart E-Commerce Cart
-**An Intelligent E-Commerce Cart Project Using Python**
+**An Intelligent E-Commerce Cart Project Using Python.**
 
 <p align="center">
   <img src="[https://img.shields.io/badge/Python-Programming-blue?logo=python](https://img.shields.io/badge/Python-Programming-blue?logo=python)" />
